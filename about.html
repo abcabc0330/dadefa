@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Starter</title>
+  <meta name="description" content="What this starter site is, what it includes, and how to make it yours.">
+  <link rel="canonical" href="https://dadefa-starter-site.pages.dev/about">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About — Starter">
+  <meta property="og:description" content="What this starter site is and how to make it yours.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-dot"></span>Starter</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page wrap">
+    <p class="eyebrow">About</p>
+    <h1>The short version.</h1>
+    <p class="lede">This site exists to prove a pipeline works: files → Git → GitHub → Cloudflare Pages. The content is deliberately ordinary so the plumbing is what you notice.</p>
+
+    <div class="prose">
+      <h2>What's inside</h2>
+      <p>Three pages (home, about, privacy), one stylesheet, one small script for the year and mobile menu, plus a sitemap and robots file. No framework, no package manager, no accounts required to view it.</p>
+
+      <h2>Why static</h2>
+      <p>Static files are cheap, fast and hard to break. If you only need to show information, a server is usually a solution looking for a problem.</p>
+
+      <h2>Making it yours</h2>
+      <p>Change the title and description in each page's <code>&lt;head&gt;</code>, replace the copy, swap the accent colour in <code>styles.css</code>, then update the canonical URLs to your own domain. Delete anything you don't need.</p>
+
+      <h2>Deployment</h2>
+      <p>The repository is public. Cloudflare Pages deploys from a direct upload of this folder; connect the GitHub repo in the dashboard if you want pushes to trigger builds automatically.</p>
+    </div>
+
+    <p class="back"><a href="index.html">← Back to home</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Starter</span>
+      <span class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

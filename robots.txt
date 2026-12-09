@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dadefa-starter-site.pages.dev/sitemap.xml

@@ -19,12 +19,12 @@ Then open http://localhost:8000.
 
 ## Deploy
 
-Connected to GitHub as `abcabc0330/dadefa-starter-site`. Cloudflare Pages project: `dadefa-starter-site`.
+Connected to GitHub as `abcabc0330/dadefa`. Push to `main` triggers an automatic production deployment on the Cloudflare Pages project `dadefa`.
 
-Direct upload update:
+No manual upload is needed:
 
 ```sh
-wrangler pages deploy . --project-name=dadefa-starter-site --branch=main
+git push
 ```
 
 Live at https://dadefa.com (apex and www both point to the Pages project).

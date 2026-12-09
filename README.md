@@ -27,4 +27,4 @@ Direct upload update:
 wrangler pages deploy . --project-name=dadefa-starter-site --branch=main
 ```
 
-Replace the placeholder canonical URLs in the HTML heads, sitemap and robots with your own domain when you have one.
+Live at https://dadefa.com (apex and www both point to the Pages project).
